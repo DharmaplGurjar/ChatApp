@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App with Rooms</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1>CHAT APP (with Rooms)</h1>
+
+    <input type="text" id="roomInput" placeholder="Enter room name...">
+    <button id="joinButton">Join Room</button>
+
+    <h3 id="currentRoom">Not in a room</h3>
+
+    <div id="messageDisplay"></div>
+
+    <input type="text" id="messageInput" placeholder="Type your message here...">
+    <button id="sendButton">Send</button>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./client.js"></script>
+</body>
+</html>
+

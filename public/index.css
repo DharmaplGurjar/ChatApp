@@ -1,0 +1,153 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f3f4f6;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #111827;
+    margin-bottom: 20px;
+  }
+  
+  /* Room join controls */
+  .room-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  
+  #roomInput {
+    flex: 1;
+    min-width: 200px;
+    height: 44px;
+    padding: 0 14px;
+    font-size: 16px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 12px;
+    background: #fff;
+    outline: none;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+  }
+  
+  #roomInput:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, .15);
+  }
+  
+  #joinButton {
+    height: 44px;
+    padding: 0 18px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(180deg, #3b82f6, #2563eb);
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, .25);
+    transition: transform 120ms ease, box-shadow 160ms ease;
+  }
+  
+  #joinButton:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(37,99,235,.28);
+  }
+  
+  #joinButton:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(37,99,235,.22);
+  }
+  
+  .room-label {
+    text-align: center;
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 10px;
+  }
+  
+  /* Message box */
+  #messageDisplay {
+    height: 50vh;
+    width: 80%;
+    max-width: 700px;
+    background-color: white;
+    overflow-y: auto;
+    padding: 12px;
+    border: 2px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+    border-radius: 10px;
+    margin: 0 auto 20px auto;
+  }
+  
+  /* Send controls */
+  .send-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  #messageInput {
+    flex: 1;
+    min-width: 200px;
+    height: 44px;
+    padding: 0 14px;
+    font-size: 16px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 12px;
+    background: #fff;
+    outline: none;
+  }
+  
+  #sendButton {
+    height: 44px;
+    padding: 0 18px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(180deg, #34d399, #10b981);
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(16,185,129,.25);
+    transition: transform 120ms ease, box-shadow 160ms ease;
+  }
+  
+  #sendButton:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(16,185,129,.28);
+  }
+  
+  #sendButton:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(16,185,129,.22);
+  }
+  
+  /* Chat message bubbles */
+  .message {
+    max-width: 70%;
+    padding: 10px 14px;
+    margin: 8px 0;
+    border-radius: 14px;
+    clear: both;
+    word-wrap: break-word;
+  }
+  
+  .my-message {
+    background: #d1fae5;
+    margin-left: auto;
+    border-bottom-right-radius: 0;
+  }
+  
+  .other-message {
+    background: #e0f2fe;
+    margin-right: auto;
+    border-bottom-left-radius: 0;
+  }
+  
